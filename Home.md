@@ -16,7 +16,7 @@ Object team{<br>
 function playMatch ()<br>
 &nbsp;&nbsp;&nbsp;&nbsp;gets a random value of goals between 0 and 5 and assigns the points<br>
 &nbsp;&nbsp;&nbsp;&nbsp;must count total of goals between all the matches<br>
-&nbsp;&nbsp;&nbsp;&nbsp;if it's the first day, iterate each team to matx the rest<br>
+&nbsp;&nbsp;&nbsp;&nbsp;if it's the first day, iterate each team to match the rest<br>
 &nbsp;&nbsp;&nbsp;&nbsp;if it's the second or more match day, play until tie-breaker (repeat random 0-5 until they are different)<br>
 <br>
 function orderList ()<br>
