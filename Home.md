@@ -43,6 +43,7 @@ function resultsTableSetup (team, teamPoints, totalGoals)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;show the table<br>
 <br>
 <br>
+
 ## Step by Step<br>
 
 fillUp()<br>
@@ -70,22 +71,5 @@ playMatch() + show result<br>
 *Repeat with 3rd and 4th*<br>
 *Repeat with 1st and 2nd*<br>
 Show the winner
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
