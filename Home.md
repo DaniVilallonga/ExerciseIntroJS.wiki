@@ -27,7 +27,7 @@ function playMatch ()<br>
 &nbsp;&nbsp;&nbsp;&nbsp;must add the total of goals at the end of a match<br>
 &nbsp;&nbsp;&nbsp;&nbsp;if it's the first day, iterate each team to match the rest<br>
 &nbsp;&nbsp;&nbsp;&nbsp;if it's the second or more match day, play until tie-breaker (repeat random 0-5 until they are different)<br>
-&nbsp;&nbsp;&nbsp;&nbsp;if it's the first day call resultsTableSetup()<br>
+&nbsp;&nbsp;&nbsp;&nbsp;if it's the first three days call resultsTableSetup()<br>
 <br>
 function orderList ()<br>
 &nbsp;&nbsp;&nbsp;&nbsp;go over the array ordering the teams according to it's points<br>
