@@ -2,7 +2,7 @@
 <br><br>
 ## Initial thoughts of the project
 <br>
-Object team{<br>
+Class team{<br>
 &nbsp;&nbsp;&nbsp;&nbsp;name: country,<br>
 &nbsp;&nbsp;&nbsp;&nbsp;totalGoals: N,<br>
 &nbsp;&nbsp;&nbsp;&nbsp;matchGoals: 0-5,<br>
