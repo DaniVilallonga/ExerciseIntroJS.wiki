@@ -29,7 +29,7 @@ function nextMatchDay ()<br>
 &nbsp;&nbsp;&nbsp;&nbsp;go over the Arrays doing matchDay++ to move from classification to playoffs, to semis and finals<br>
 <br>
 
-### Step by Step<br>
+## Step by Step<br>
 
 fillUp()<br>
 <br>
@@ -46,7 +46,7 @@ playMatch()+show result<br>
 <br>
 Show grid with teams, points and goals of the first day.<br>
 *Repeat with all groups*<br>
-**Repeat with the rest of days**<br>
+*Repeat with the rest of days*<br>
 <br>
 
 
