@@ -54,7 +54,7 @@ Matches of the second day+show results<br>
 Matches of the third day+show results<br>
 *Repeat for each group*<br>
 <br>
-Start of Euro Women's Cup<br>
+**Start of Euro Women's Cup**<br>
 Group A - Day 1<br>
 playMatch()<br>
 resultsTableSetup()<br>
