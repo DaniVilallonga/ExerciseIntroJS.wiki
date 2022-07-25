@@ -20,7 +20,7 @@ object matchResults {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;difference: ,<br>
 <br>
 function fillUp()<br>
-&nbsp;&nbsp;&nbsp;&nbsp;fill up 4 Arrays [4 teams each] with teams in random positions and random groups<br>
+&nbsp;&nbsp;&nbsp;&nbsp;fill up an Array with teams and shuffles them randomly<br>
 <br>
 function playMatch ()<br>
 &nbsp;&nbsp;&nbsp;&nbsp;gets a random value of goals between 0 and 5 and assigns the points<br>
