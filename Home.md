@@ -4,12 +4,7 @@
 <br>
 Class team{<br>
 &nbsp;&nbsp;&nbsp;&nbsp;team: country,<br>
-&nbsp;&nbsp;&nbsp;&nbsp;totalGoals: N,<br>
-&nbsp;&nbsp;&nbsp;&nbsp;matchGoals: 0-5,<br>
-&nbsp;&nbsp;&nbsp;&nbsp;teamPoints: Y,<br>
-&nbsp;&nbsp;&nbsp;&nbsp;matchDay: 0-X,<br>
-&nbsp;&nbsp;&nbsp;&nbsp;group: 1-4,<br>
-&nbsp;&nbsp;&nbsp;&nbsp;position: (1-4), controls the team's position on their group (in points and general classification)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;group: A-B,<br>
 }<br>
 <br>
 object matchResults {<br>
